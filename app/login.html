@@ -1,0 +1,47 @@
+<?php include ('server.php') ?>
+<html>
+<head>
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <title>HTML Login Form</title>
+      <link rel="stylesheet" href="login.css">
+</head>
+
+<body>
+      <div class="main">
+            <h1>AgroHelp</h1>
+            <h3>Enter your login credentials</h3>
+            <?php include('errors.php'); ?>
+            <form action="login.php" method="post">
+                  <label for="username">
+                        Username:
+                  </label>
+                  <input type="text" 
+                         id="username" 
+                         name="username" 
+                         placeholder="Enter your Username" required>
+
+                  <label for="password">
+                        Password:
+                  </label>
+                  <input type="password"
+                         id="password" 
+                         name="password"
+                         placeholder="Enter your Password" required>
+
+                  <div class="wrap">
+                        <button type="submit" name="login">
+                             Submit
+                        </button>
+                  </div>
+            </form>
+            <p>Not registered?
+                  <a href="register.php"
+                     style="text-decoration: none;">
+                        Create an account
+                  </a>
+            </p>
+      </div>
+</body>
+
+</html>

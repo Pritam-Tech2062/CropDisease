@@ -1,0 +1,1 @@
+trained plant disease prediction model link: c:\.vscode\SE_Mini_Project_Plant_Disease_Prediction\app\trained_model\plant_disease_prediction_model.h5
