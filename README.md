@@ -1,5 +1,3 @@
-For this one, I’d keep it **ML-focused** rather than trying to force it into your Java backend profile. Since you used **Python + CNN + Streamlit**, that is the strongest and most honest presentation.
-
 # 🌱 Plant Disease Prediction
 
 This project is an **image classification system built with Python and Convolutional Neural Networks (CNN)** to identify plant diseases from leaf images.
